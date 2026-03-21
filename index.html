@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Radha Krishnan Vidya Mandir Inter College - Excellence in Education</title>
+    <title>Dr. Radha Krishnan Vidya Mandir Inter College - A Legacy of Excellence Since 1989</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -61,10 +61,14 @@
             justify-content: center;
             margin: 0 auto 20px;
             animation: pulse 1.5s infinite;
+            overflow: hidden;
         }
 
-        .preloader-logo i {
-            font-size: 50px;
+        .preloader-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
         }
 
         @keyframes pulse {
@@ -78,7 +82,7 @@
             background: rgba(255,255,255,0.3);
             border-radius: 2px;
             overflow: hidden;
-            margin-top: 20px;
+            margin: 20px auto 0;
         }
 
         .loading-bar::after {
@@ -141,7 +145,7 @@
         .header-content {
             max-width: 1400px;
             margin: 0 auto;
-            padding: 15px 20px;
+            padding: 10px 20px;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -153,17 +157,20 @@
             gap: 15px;
         }
 
+        /* LOGO IMAGE - Change 'logo.png' to your logo file */
         .logo-icon {
-            width: 70px;
-            height: 70px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            width: 75px;
+            height: 75px;
             border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 30px;
+            overflow: hidden;
             box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            flex-shrink: 0;
+        }
+
+        .logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .logo-text h1 {
@@ -212,14 +219,15 @@
         }
 
         /* Hero Section */
-       .hero {
-    height: calc(100vh - 100px); /* approx header + topbar ke hisab se adjust kar sakte ho */
-    min-height: 600px;
-    position: relative;
-    overflow: hidden;
-    padding: 0;
-    margin: 0;
-}
+        .hero {
+            height: calc(100vh - 100px);
+            min-height: 600px;
+            position: relative;
+            overflow: hidden;
+            padding: 0;
+            margin: 0;
+        }
+
         .hero-slider {
             position: absolute;
             width: 100%;
@@ -247,19 +255,24 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: linear-gradient(135deg, rgba(26, 35, 126, 0.8), rgba(198, 40, 40, 0.6));
+            background: linear-gradient(135deg, rgba(26, 35, 126, 0.85), rgba(198, 40, 40, 0.7));
+            z-index: 1;
         }
 
+        /* Hero Slide Background Images - Change these to your school images */
         .hero-slide:nth-child(1) {
-            background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%);
+            background-image: url('images/hero-slide-1.jpg');
+            background-color: #1a237e;
         }
 
         .hero-slide:nth-child(2) {
-            background: linear-gradient(135deg, #c62828 0%, #d32f2f 50%, #e53935 100%);
+            background-image: url('images/hero-slide-2.jpg');
+            background-color: #c62828;
         }
 
         .hero-slide:nth-child(3) {
-            background: linear-gradient(135deg, #1565c0 0%, #1976d2 50%, #2196f3 100%);
+            background-image: url('images/hero-slide-3.jpg');
+            background-color: #1565c0;
         }
 
         .hero-content {
@@ -283,10 +296,25 @@
             line-height: 1.2;
         }
 
-        .hero-text p {
+        .hero-text .hero-subtitle {
             font-size: 22px;
+            margin-bottom: 15px;
+            animation: fadeInUp 1s 0.2s backwards;
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        .hero-text p {
+            font-size: 20px;
             margin-bottom: 40px;
             animation: fadeInUp 1s 0.3s backwards;
+        }
+
+        .hero-text .founder-info {
+            font-size: 16px;
+            margin-bottom: 10px;
+            animation: fadeInUp 1s 0.4s backwards;
+            opacity: 0.9;
         }
 
         .hero-buttons {
@@ -414,11 +442,203 @@
             50% { transform: translateY(-30px) rotate(180deg); }
         }
 
+        /* Founder Section */
+        .founder-section {
+            background: linear-gradient(135deg, #0d1452, #1a237e);
+            padding: 80px 20px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .founder-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .founder-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .founder-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .founder-header h2 {
+            font-size: 38px;
+            color: var(--gold);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .founder-header h2 .star {
+            color: var(--gold);
+            font-size: 28px;
+        }
+
+        .founder-header p {
+            font-size: 18px;
+            color: rgba(255,255,255,0.9);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .founder-grid {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 50px;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .founder-profile {
+            text-align: center;
+        }
+
+        /* FOUNDER IMAGE - Change 'founder.jpg' to your founder image */
+        .founder-image {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            border: 5px solid var(--gold);
+            box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .founder-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .founder-name {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 5px;
+        }
+
+        .founder-title {
+            font-size: 16px;
+            color: rgba(255,255,255,0.8);
+            font-style: italic;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .highlight-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.15);
+            transition: all 0.3s;
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.15);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        /* HIGHLIGHT IMAGES - Change to your images */
+        .highlight-icon {
+            height: 160px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .highlight-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .highlight-card:hover .highlight-icon img {
+            transform: scale(1.1);
+        }
+
+        .highlight-label {
+            padding: 15px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Vision Mission About Cards */
+        .vma-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .vma-card {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            padding: 35px 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.15);
+            transition: all 0.3s;
+        }
+
+        .vma-card:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-5px);
+        }
+
+        .vma-card h3 {
+            font-size: 26px;
+            color: var(--gold);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .vma-card p {
+            color: rgba(255,255,255,0.85);
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .vma-card .vma-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--gold), #ffab00);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 30px;
+            color: var(--primary);
+        }
+
         /* Stats Section */
         .stats {
             background: var(--primary);
             padding: 60px 20px;
-            margin-top: -100px;
             position: relative;
             z-index: 30;
         }
@@ -523,17 +743,19 @@
             position: relative;
         }
 
+        /* ABOUT SECTION IMAGE - Change 'about-school.jpg' to your image */
         .about-image-main {
             width: 100%;
             height: 400px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
             border-radius: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 100px;
+            overflow: hidden;
             box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+        }
+
+        .about-image-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .about-image-badge {
@@ -619,25 +841,38 @@
             box-shadow: 0 20px 60px rgba(0,0,0,0.15);
         }
 
+        /* PROGRAM IMAGES - Change to your images */
         .program-icon {
-            height: 200px;
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .program-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .program-card:hover .program-icon img {
+            transform: scale(1.1);
+        }
+
+        .program-icon .program-overlay-icon {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            width: 50px;
+            height: 50px;
+            background: white;
+            border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 80px;
-            color: white;
-        }
-
-        .program-card:nth-child(1) .program-icon {
-            background: linear-gradient(135deg, #4caf50, #8bc34a);
-        }
-
-        .program-card:nth-child(2) .program-icon {
-            background: linear-gradient(135deg, #2196f3, #03a9f4);
-        }
-
-        .program-card:nth-child(3) .program-icon {
-            background: linear-gradient(135deg, #9c27b0, #e91e63);
+            color: var(--primary);
+            font-size: 22px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
         }
 
         .program-content {
@@ -699,11 +934,12 @@
         .facility-card {
             background: rgba(255,255,255,0.1);
             backdrop-filter: blur(10px);
-            padding: 40px 20px;
+            padding: 0;
             border-radius: 20px;
             text-align: center;
             transition: all 0.3s;
             border: 1px solid rgba(255,255,255,0.2);
+            overflow: hidden;
         }
 
         .facility-card:hover {
@@ -711,19 +947,41 @@
             transform: translateY(-10px);
         }
 
-        .facility-card i {
-            font-size: 50px;
-            color: var(--gold);
-            margin-bottom: 20px;
+        /* FACILITY IMAGES - Change to your images */
+        .facility-img {
+            width: 100%;
+            height: 140px;
+            overflow: hidden;
         }
 
-        .facility-card h3 {
-            font-size: 20px;
+        .facility-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .facility-card:hover .facility-img img {
+            transform: scale(1.1);
+        }
+
+        .facility-info {
+            padding: 20px 15px;
+        }
+
+        .facility-info i {
+            font-size: 30px;
+            color: var(--gold);
             margin-bottom: 10px;
         }
 
-        .facility-card p {
-            font-size: 14px;
+        .facility-info h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .facility-info p {
+            font-size: 13px;
             opacity: 0.8;
         }
 
@@ -740,21 +998,27 @@
             gap: 20px;
         }
 
+        /* GALLERY IMAGES - Change to your images */
         .gallery-item {
             aspect-ratio: 1;
             border-radius: 15px;
             overflow: hidden;
             position: relative;
             cursor: pointer;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 40px;
         }
 
-        .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; font-size: 80px; }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.15);
+        }
+
+        .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
 
         .gallery-item::before {
             content: '';
@@ -763,9 +1027,10 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0,0,0,0.5);
+            background: linear-gradient(to top, rgba(26, 35, 126, 0.8), transparent);
             opacity: 0;
             transition: opacity 0.3s;
+            z-index: 1;
         }
 
         .gallery-item:hover::before {
@@ -774,13 +1039,21 @@
 
         .gallery-overlay {
             position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
+            bottom: 15px;
+            left: 15px;
+            right: 15px;
             color: white;
-            font-size: 30px;
+            font-size: 14px;
             opacity: 0;
             transition: opacity 0.3s;
+            z-index: 2;
+            font-weight: 500;
+        }
+
+        .gallery-overlay i {
+            font-size: 24px;
+            margin-bottom: 5px;
+            display: block;
         }
 
         .gallery-item:hover .gallery-overlay {
@@ -812,20 +1085,39 @@
             transform: translateY(-10px);
         }
 
+        /* EVENT IMAGES */
+        .event-image {
+            height: 180px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .event-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
         .event-date {
+            position: absolute;
+            top: 15px;
+            left: 15px;
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             color: white;
-            padding: 20px;
+            padding: 10px 15px;
             text-align: center;
+            border-radius: 10px;
+            z-index: 2;
         }
 
         .event-date .day {
-            font-size: 48px;
+            font-size: 28px;
             font-weight: 800;
+            line-height: 1;
         }
 
         .event-date .month {
-            font-size: 18px;
+            font-size: 12px;
             text-transform: uppercase;
         }
 
@@ -886,17 +1178,21 @@
             to { opacity: 1; }
         }
 
+        /* TESTIMONIAL AVATARS - Change to parent photos */
         .testimonial-avatar {
             width: 100px;
             height: 100px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
             border-radius: 50%;
             margin: 0 auto 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 40px;
+            overflow: hidden;
+            border: 4px solid var(--gold);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .testimonial-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .testimonial-quote {
@@ -984,6 +1280,11 @@
             color: var(--primary);
         }
 
+        .contact-item:hover p,
+        .contact-item:hover h4 {
+            color: white;
+        }
+
         .contact-item i {
             width: 50px;
             height: 50px;
@@ -1062,28 +1363,15 @@
         }
 
         /* Map Section */
-        .map {
+        .map-section {
             height: 400px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
+            position: relative;
         }
 
-        .map-placeholder {
-            text-align: center;
-        }
-
-        .map-placeholder i {
-            font-size: 80px;
-            margin-bottom: 20px;
-            opacity: 0.5;
-        }
-
-        .map-placeholder p {
-            font-size: 20px;
-            opacity: 0.8;
+        .map-section iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
         }
 
         /* Footer */
@@ -1106,6 +1394,20 @@
             margin-bottom: 20px;
             color: var(--gold);
             line-height: 1.3;
+        }
+
+        .footer-about .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .footer-about .footer-logo img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
         }
 
         .footer-about p {
@@ -1240,10 +1542,26 @@
             text-align: center;
             transform: scale(0.8);
             transition: transform 0.3s;
+            max-height: 90vh;
+            overflow-y: auto;
         }
 
         .modal.active .modal-content {
             transform: scale(1);
+        }
+
+        .modal-content .modal-logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            overflow: hidden;
+        }
+
+        .modal-content .modal-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .modal-content h2 {
@@ -1274,7 +1592,7 @@
 
         .ticker-content {
             display: flex;
-            animation: ticker 20s linear infinite;
+            animation: ticker 30s linear infinite;
         }
 
         .ticker-item {
@@ -1287,6 +1605,41 @@
         @keyframes ticker {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            text-decoration: none;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s;
+            animation: whatsappPulse 2s infinite;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes whatsappPulse {
+            0%, 100% { box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 5px 30px rgba(37, 211, 102, 0.7); }
+        }
+
+        /* Image placeholder fallback */
+        img {
+            background-color: #e0e0e0;
         }
 
         /* Responsive */
@@ -1323,6 +1676,15 @@
             .footer-container {
                 grid-template-columns: 1fr 1fr;
             }
+
+            .founder-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .highlights-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
         }
 
         @media (max-width: 768px) {
@@ -1345,11 +1707,11 @@
             }
 
             .stats-container {
-                grid-template-columns: 1fr;
+                grid-template-columns: 1fr 1fr;
             }
 
             .facilities-container {
-                grid-template-columns: 1fr;
+                grid-template-columns: 1fr 1fr;
             }
 
             .events-container {
@@ -1382,6 +1744,61 @@
             .section-header h2 {
                 font-size: 32px;
             }
+
+            .founder-header h2 {
+                font-size: 28px;
+            }
+
+            .highlights-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .vma-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .gallery-item:nth-child(1) {
+                grid-column: span 2;
+            }
+
+            .hero-text .hero-subtitle {
+                font-size: 16px;
+            }
+
+            .hero-text .founder-info {
+                font-size: 13px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-container {
+                grid-template-columns: 1fr;
+            }
+
+            .facilities-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h2 {
+                font-size: 26px;
+            }
+
+            .logo-icon {
+                width: 55px;
+                height: 55px;
+            }
+
+            .logo-text h1 {
+                font-size: 15px;
+            }
         }
 
         /* Mobile Menu */
@@ -1397,6 +1814,7 @@
             padding: 30px;
             transition: left 0.3s;
             box-shadow: 5px 0 30px rgba(0,0,0,0.2);
+            overflow-y: auto;
         }
 
         .mobile-nav.active {
@@ -1412,8 +1830,20 @@
             color: var(--dark);
         }
 
+        .mobile-nav-logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .mobile-nav-logo img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid var(--primary);
+        }
+
         .mobile-nav-links {
-            margin-top: 60px;
+            margin-top: 20px;
         }
 
         .mobile-nav-links a {
@@ -1447,6 +1877,49 @@
             opacity: 1;
             visibility: visible;
         }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10002;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+        }
+
+        .lightbox.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90vh;
+            border-radius: 10px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 40px;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .lightbox-close:hover {
+            transform: rotate(90deg);
+        }
     </style>
 </head>
 <body>
@@ -1454,41 +1927,57 @@
     <div class="preloader" id="preloader">
         <div class="preloader-content">
             <div class="preloader-logo">
-                <i class="fas fa-graduation-cap"></i>
+                <!-- CHANGE: logo.png → apna logo file -->
+                <img src="logo.png" alt="RKVM Logo">
             </div>
             <h2>Dr. Radha Krishnan Vidya Mandir Inter College</h2>
-            <p>Loading Excellence...</p>
+            <p>A Legacy of Excellence Since 1989...</p>
             <div class="loading-bar"></div>
         </div>
+    </div>
+
+    <!-- Lightbox for Gallery -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img src="" alt="Gallery Image" id="lightboxImg">
     </div>
 
     <!-- Mobile Menu -->
     <div class="mobile-overlay" id="mobileOverlay"></div>
     <nav class="mobile-nav" id="mobileNav">
         <span class="mobile-nav-close" id="mobileNavClose"><i class="fas fa-times"></i></span>
+        <div class="mobile-nav-logo">
+            <!-- CHANGE: logo.png → apna logo file -->
+            <img src="logo.png" alt="RKVM Logo">
+            <p style="color: var(--primary); font-weight: 600; margin-top: 10px; font-size: 14px;">RKVM Inter College</p>
+        </div>
         <div class="mobile-nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#programs">Programs</a>
-            <a href="#facilities">Facilities</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#events">Events</a>
-            <a href="#contact">Contact</a>
-            <a href="#" class="btn btn-primary" style="margin-top: 20px; text-align: center;" onclick="openModal()">Apply Now</a>
+            <a href="#home"><i class="fas fa-home"></i> Home</a>
+            <a href="#about"><i class="fas fa-info-circle"></i> About Us</a>
+            <a href="#programs"><i class="fas fa-book"></i> Programs</a>
+            <a href="#facilities"><i class="fas fa-building"></i> Facilities</a>
+            <a href="#gallery"><i class="fas fa-images"></i> Gallery</a>
+            <a href="#events"><i class="fas fa-calendar"></i> Events</a>
+            <a href="#contact"><i class="fas fa-phone"></i> Contact</a>
+            <a href="#" class="btn btn-primary" style="margin-top: 20px; text-align: center; display: block;" onclick="openModal()">
+                <i class="fas fa-user-plus"></i> Apply Now
+            </a>
         </div>
     </nav>
 
     <!-- Notice Ticker -->
     <div class="notice-ticker">
         <div class="ticker-content">
-            <span class="ticker-item">📢 Admissions Open for 2024-25 Session! Apply Now!</span>
+            <span class="ticker-item">📢 Admissions Open for 2025-26 Session! Apply Now!</span>
             <span class="ticker-item">🏆 Our Students Secured Top Ranks in Board Exams!</span>
-            <span class="ticker-item">📚 Annual Day Celebration on 15th December 2024</span>
-            <span class="ticker-item">🎨 Art & Science Exhibition - Coming Soon!</span>
-            <span class="ticker-item">📢 Admissions Open for 2024-25 Session! Apply Now!</span>
+            <span class="ticker-item">⭐ Founded on Teacher's Day - 5th September 1989 by Dr. Manju Jain</span>
+            <span class="ticker-item">📚 "Learning for a Better Tomorrow" — Value-Based Education</span>
+            <span class="ticker-item">🎨 Modern Facilities | Smart Learning | Holistic Development</span>
+            <span class="ticker-item">📢 Admissions Open for 2025-26 Session! Apply Now!</span>
             <span class="ticker-item">🏆 Our Students Secured Top Ranks in Board Exams!</span>
-            <span class="ticker-item">📚 Annual Day Celebration on 15th December 2024</span>
-            <span class="ticker-item">🎨 Art & Science Exhibition - Coming Soon!</span>
+            <span class="ticker-item">⭐ Founded on Teacher's Day - 5th September 1989 by Dr. Manju Jain</span>
+            <span class="ticker-item">📚 "Learning for a Better Tomorrow" — Value-Based Education</span>
+            <span class="ticker-item">🎨 Modern Facilities | Smart Learning | Holistic Development</span>
         </div>
     </div>
 
@@ -1496,8 +1985,9 @@
     <div class="top-bar">
         <div class="top-bar-content">
             <div class="top-bar-info">
-                <a href="tel:+919876543210"><i class="fas fa-phone"></i> +91 987-654-3210</a>
-                <a href="mailto:info@drrkvidyamandir.com"><i class="fas fa-envelope"></i> info@drrkvidyamandir.com</a>
+                <a href="tel:+918808755444"><i class="fas fa-phone"></i> +91 88087 55444</a>
+                <a href="tel:+919648852205"><i class="fas fa-phone"></i> +91 96488 52205</a>
+                <a href="mailto:rkvm1098@gmail.com"><i class="fas fa-envelope"></i> rkvm1098@gmail.com</a>
                 <a href="#"><i class="fas fa-clock"></i> Mon - Sat: 8:00 AM - 4:00 PM</a>
             </div>
             <div class="social-links">
@@ -1514,11 +2004,12 @@
         <div class="header-content">
             <div class="logo">
                 <div class="logo-icon">
-                    <i class="fas fa-graduation-cap"></i>
+                    <!-- CHANGE: logo.png → apna logo file name -->
+                    <img src="logo.png" alt="RKVM Inter College Logo">
                 </div>
                 <div class="logo-text">
                     <h1>Dr. Radha Krishnan Vidya Mandir<br>Inter College</h1>
-                    <p>Excellence in Education Since 1985</p>
+                    <p>A Legacy of Excellence Since 1989 </p>
                 </div>
             </div>
             <nav class="nav">
@@ -1539,6 +2030,7 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-slider">
+            <!-- CHANGE: hero-slide-1.jpg, hero-slide-2.jpg, hero-slide-3.jpg → apni school images -->
             <div class="hero-slide active">
                 <div class="floating-shapes">
                     <div class="shape"></div>
@@ -1563,11 +2055,13 @@
         </div>
         <div class="hero-content">
             <div class="hero-text">
-                <h2>Welcome to<br>Dr. Radha Krishnan Vidya Mandir Inter College</h2>
-                <p>Shaping Tomorrow's Leaders with Quality Education, Values & Innovation</p>
+                <div class="hero-subtitle">⭐ A Legacy of Excellence Since 1989 ⭐</div>
+                <h2>Dr. Radha Krishnan Vidya Mandir<br>Inter College</h2>
+                <p class="founder-info">Inspired by Dr. Sarvepalli Radhakrishnan | Founded on Teacher's Day - 5 Sept. 1989</p>
+                <p>Nurturing Future Leaders with Modern Skills, Values & Holistic Development</p>
                 <div class="hero-buttons">
                     <a href="#" class="btn btn-primary" onclick="openModal()">
-                        <i class="fas fa-user-plus"></i> Admission 2024-25
+                        <i class="fas fa-user-plus"></i> Admission 2025-26
                     </a>
                     <a href="#about" class="btn btn-secondary">
                         <i class="fas fa-play"></i> Explore More
@@ -1581,6 +2075,74 @@
             <span class="slider-dot" data-slide="2"></span>
         </div>
     </section>
+
+    <!-- Founder & Legacy Section -->
+    <div class="founder-section">
+        <div class="founder-container">
+            <div class="founder-header">
+                <h2><span class="star">⭐</span> A Legacy of Excellence Since 1989 <span class="star">⭐</span></h2>
+                <p>Inspired by Dr. Sarvepalli Radhakrishnan, our School was founded on Teacher's Day - 5 Sept. 1989</p>
+            </div>
+
+            <div class="founder-grid">
+                <div class="founder-profile">
+                    <div class="founder-image">
+                        <!-- CHANGE: founder.jpg → apni founder ki photo -->
+                        <img src="images/Manju Jain.png" alt="Dr. Manju Jain - Founder">
+                    </div>
+                    <div class="founder-name">Dr. Manju Jain</div>
+                    <div class="founder-title">Founder</div>
+                </div>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <!-- CHANGE: highlight-facilities.jpg → apni image -->
+                            <img src="images/Computer lab.png" alt="Modern Facilities">
+                        </div>
+                        <div class="highlight-label">Modern Facilities</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <!-- CHANGE: highlight-smart-learning.jpg → apni image -->
+                            <img src="images/Science lab.png" alt="Smart Learning">
+                        </div>
+                        <div class="highlight-label">Smart Learning</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <!-- CHANGE: highlight-holistic.jpg → apni image -->
+                            <img src="images/Holistic.png" alt="Holistic Development">
+                        </div>
+                        <div class="highlight-label">Holistic Development</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vma-grid">
+                <div class="vma-card">
+                    <div class="vma-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <h3>About Us</h3>
+                    <p>Founded in 1989 by Dr. Manju Jain to nurture future leaders with modern skills. Our institution has been a beacon of quality education for over 35 years in Unnao.</p>
+                </div>
+                <div class="vma-card">
+                    <div class="vma-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To inspire young minds with freedom, kindness, respect, and a strong sense of responsibility. We envision creating global citizens with Indian values.</p>
+                </div>
+                <div class="vma-card">
+                    <div class="vma-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>"Learning for a Better Tomorrow" — empowering students through value-based education that builds character, confidence, and competence.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Stats Section -->
     <section class="stats">
@@ -1610,7 +2172,7 @@
                 <div class="stat-icon">
                     <i class="fas fa-calendar-alt"></i>
                 </div>
-                <div class="stat-number" data-count="39">0</div>
+                <div class="stat-number" data-count="35">0</div>
                 <div class="stat-label">Years of Excellence</div>
             </div>
         </div>
@@ -1621,30 +2183,31 @@
         <div class="about-container">
             <div class="about-image">
                 <div class="about-image-main">
-                    <i class="fas fa-school"></i>
+                    <!-- CHANGE: about-school.jpg → apni school building ki photo -->
+                    <img src="images/Campus.png" alt="RKVM Inter College Building">
                 </div>
-                <div class="about-image-badge">Since 1985</div>
+                <div class="about-image-badge">Since 1989</div>
             </div>
             <div class="about-content">
                 <h3>About Dr. Radha Krishnan Vidya Mandir Inter College</h3>
-                <p>Dr. Radha Krishnan Vidya Mandir Inter College is one of the premier educational institutions in the region, committed to providing quality education that combines academic excellence with character development.</p>
-                <p>Our mission is to nurture young minds and prepare them for the challenges of tomorrow while instilling in them the values of integrity, respect, and lifelong learning.</p>
+                <p>Founded in 1989 by Dr. Manju Jain on Teacher's Day (5th September), inspired by the great philosopher and educationist Dr. Sarvepalli Radhakrishnan. Our institution was established with the vision to nurture future leaders with modern skills and strong values.</p>
+                <p>Located in Civil Lines, Unnao, our school is committed to providing quality education that combines academic excellence with character development. Our mission — "Learning for a Better Tomorrow" — drives us to empower students through value-based education that builds confidence, competence, and a strong sense of responsibility.</p>
                 <div class="about-features">
                     <div class="about-feature">
-                        <i class="fas fa-book-reader"></i>
-                        <span>Quality Education</span>
+                        <i class="fas fa-microscope"></i>
+                        <span>Modern Facilities</span>
                     </div>
                     <div class="about-feature">
-                        <i class="fas fa-users"></i>
-                        <span>Expert Faculty</span>
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Smart Learning</span>
                     </div>
                     <div class="about-feature">
-                        <i class="fas fa-laptop"></i>
-                        <span>Smart Classrooms</span>
+                        <i class="fas fa-puzzle-piece"></i>
+                        <span>Holistic Development</span>
                     </div>
                     <div class="about-feature">
-                        <i class="fas fa-futbol"></i>
-                        <span>Sports Facilities</span>
+                        <i class="fas fa-heart"></i>
+                        <span>Value-Based Education</span>
                     </div>
                 </div>
                 <a href="#" class="btn btn-primary" style="margin-top: 30px;">
@@ -1663,31 +2226,37 @@
         <div class="programs-container">
             <div class="program-card">
                 <div class="program-icon">
-                    <i class="fas fa-baby"></i>
+                    <!-- CHANGE: program-preprimary.jpg → apni image -->
+                    <img src="images/reading book.jpg" alt="Pre-Primary Section">
+                    <div class="program-overlay-icon"><i class="fas fa-baby"></i></div>
                 </div>
                 <div class="program-content">
                     <h3>Pre-Primary Section</h3>
-                    <p>Playgroup, Nursery, LKG & UKG with activity-based learning, play-way methods, and focus on early childhood development.</p>
+                    <p>Playgroup, Nursery, LKG & UKG with activity-based learning, play-way methods, and focus on early childhood development and holistic growth.</p>
                     <a href="#" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
             <div class="program-card">
                 <div class="program-icon">
-                    <i class="fas fa-book"></i>
+                    <!-- CHANGE: program-primary.jpg → apni image -->
+                    <img src="images/School students in uniform portrait.png" alt="Primary Section">
+                    <div class="program-overlay-icon"><i class="fas fa-book"></i></div>
                 </div>
                 <div class="program-content">
                     <h3>Primary Section</h3>
-                    <p>Classes I to V with strong foundation in academics, co-curricular activities, and personality development programs.</p>
+                    <p>Classes I to V with strong foundation in academics, co-curricular activities, smart learning environment, and personality development programs.</p>
                     <a href="#" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
             <div class="program-card">
                 <div class="program-icon">
-                    <i class="fas fa-user-graduate"></i>
+                    <!-- CHANGE: program-secondary.jpg → apni image -->
+                    <img src="images/Secondary.png" alt="Secondary & Sr. Secondary">
+                    <div class="program-overlay-icon"><i class="fas fa-user-graduate"></i></div>
                 </div>
                 <div class="program-content">
                     <h3>Secondary & Sr. Secondary</h3>
-                    <p>Classes VI to XII with UP Board curriculum, specialized streams - Science, Commerce & Arts with career guidance.</p>
+                    <p>Classes VI to XII with UP Board curriculum, specialized streams - Science, Commerce & Arts with modern facilities and career guidance.</p>
                     <a href="#" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
@@ -1697,49 +2266,97 @@
     <!-- Facilities Section -->
     <section class="facilities" id="facilities">
         <div class="section-header">
-            <h2>Our World-Class Facilities</h2>
+            <h2>Our Modern Facilities</h2>
             <p>State-of-the-art infrastructure for holistic development</p>
         </div>
         <div class="facilities-container">
             <div class="facility-card">
-                <i class="fas fa-flask"></i>
-                <h3>Science Labs</h3>
-                <p>Well-equipped Physics, Chemistry & Biology labs</p>
+                <div class="facility-img">
+                    <!-- CHANGE: facility-lab.jpg → apni image -->
+                    <img src="images/chemistry lab.jpg" alt="Science Labs">
+                </div>
+                <div class="facility-info">
+                    <i class="fas fa-flask"></i>
+                    <h3>Science Labs</h3>
+                    <p>Well-equipped Physics, Chemistry & Biology labs</p>
+                </div>
             </div>
             <div class="facility-card">
-                <i class="fas fa-desktop"></i>
-                <h3>Computer Lab</h3>
-                <p>Modern computers with high-speed internet</p>
+                <div class="facility-img">
+                    <!-- CHANGE: facility-computer.jpg → apni image -->
+                    <img src="images/computer lab 2.jpg" alt="Smart Learning">
+                </div>
+                <div class="facility-info">
+                    <i class="fas fa-desktop"></i>
+                    <h3>Smart Learning</h3>
+                    <p>Modern computers with smart classrooms</p>
+                </div>
             </div>
             <div class="facility-card">
-                <i class="fas fa-book-open"></i>
-                <h3>Library</h3>
-                <p>Vast collection of books & digital resources</p>
+                <div class="facility-img">
+                    <!-- CHANGE: facility-library.jpg → apni image -->
+                    <img src="images/carrom board.jpg" alt="Library">
+                </div>
+                <div class="facility-info">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Library</h3>
+                    <p>Vast collection of books & digital resources</p>
+                </div>
             </div>
             <div class="facility-card">
-                <i class="fas fa-futbol"></i>
-                <h3>Sports Complex</h3>
-                <p>Indoor & outdoor sports facilities</p>
+                <div class="facility-img">
+                    <!-- CHANGE: facility-sports.jpg → apni image -->
+                    <img src="images/Sports Complex.png" alt="Sports Complex">
+                </div>
+                <div class="facility-info">
+                    <i class="fas fa-futbol"></i>
+                    <h3>Sports Complex</h3>
+                    <p>Indoor & outdoor sports facilities</p>
+                </div>
             </div>
             <div class="facility-card">
-                <i class="fas fa-bus"></i>
-                <h3>Transport</h3>
-                <p>Safe GPS-enabled bus service</p>
+                <div class="facility-img">
+                    <!-- CHANGE: facility-transport.jpg → apni image -->
+                    <img src="images/Playing girl.png" alt="Transport">
+                </div>
+                <div class="facility-info">
+                    <i class="fas fa-bus"></i>
+                    <h3>Transport</h3>
+                    <p>Safe GPS-enabled bus service across Unnao</p>
+                </div>
             </div>
             <div class="facility-card">
-                <i class="fas fa-music"></i>
-                <h3>Music Room</h3>
-                <p>Vocal & instrumental training</p>
+                <div class="facility-img">
+                    <!-- CHANGE: facility-music.jpg → apni image -->
+                    <img src="images/playing place.jpg" alt="Music Room">
+                </div>
+                <div class="facility-info">
+                    <i class="fas fa-music"></i>
+                    <h3>Music Room</h3>
+                    <p>Vocal & instrumental training</p>
+                </div>
             </div>
             <div class="facility-card">
-                <i class="fas fa-palette"></i>
-                <h3>Art Studio</h3>
-                <p>Creative art & craft activities</p>
+                <div class="facility-img">
+                    <!-- CHANGE: facility-activity.jpg → apni image -->
+                    <img src="images/playing student.png" alt="Activity Room">
+                </div>
+                <div class="facility-info">
+                    <i class="fas fa-puzzle-piece"></i>
+                    <h3>Activity Room</h3>
+                    <p>Holistic development through creative activities</p>
+                </div>
             </div>
             <div class="facility-card">
-                <i class="fas fa-chalkboard"></i>
-                <h3>Smart Classes</h3>
-                <p>Interactive digital learning</p>
+                <div class="facility-img">
+                    <!-- CHANGE: facility-smartclass.jpg → apni image -->
+                    <img src="images/Seminar.png" alt="Smart Classes">
+                </div>
+                <div class="facility-info">
+                    <i class="fas fa-chalkboard"></i>
+                    <h3>Smart Classes</h3>
+                    <p>Interactive digital learning</p>
+                </div>
             </div>
         </div>
     </section>
@@ -1751,33 +2368,55 @@
             <p>Glimpses of our vibrant school life</p>
         </div>
         <div class="gallery-container">
-            <div class="gallery-item" style="background: linear-gradient(135deg, #1a237e, #3949ab);">
-                <i class="fas fa-school"></i>
-                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            <!-- CHANGE: gallery-1.jpg se gallery-7.jpg tak → apni images -->
+            <div class="gallery-item" onclick="openLightbox('images/Campus2.png')">
+                <img src="images/Campus2.png" alt="School Building">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    School Building
+                </div>
             </div>
-            <div class="gallery-item" style="background: linear-gradient(135deg, #c62828, #e53935);">
-                <i class="fas fa-users"></i>
-                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            <div class="gallery-item" onclick="openLightbox('images/Student With Awards.png')">
+                <img src="images/Student With Awards.png" alt="Students Assembly">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    Students Assembly
+                </div>
             </div>
-            <div class="gallery-item" style="background: linear-gradient(135deg, #2e7d32, #4caf50);">
-                <i class="fas fa-trophy"></i>
-                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            <div class="gallery-item" onclick="openLightbox('images/Girl with award.png')">
+                <img src="images/Girl with award.png" alt="Award Ceremony">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    Award Ceremony
+                </div>
             </div>
-            <div class="gallery-item" style="background: linear-gradient(135deg, #f57c00, #ff9800);">
-                <i class="fas fa-theater-masks"></i>
-                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            <div class="gallery-item" onclick="openLightbox('images/Sammaan.png')">
+                <img src="images/Sammaan.png" alt="Cultural Program">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    Cultural Program
+                </div>
             </div>
-            <div class="gallery-item" style="background: linear-gradient(135deg, #7b1fa2, #9c27b0);">
-                <i class="fas fa-running"></i>
-                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            <div class="gallery-item" onclick="openLightbox('images/Chess playing2.png')">
+                <img src="images/Chess playing2.png" alt="Sports Day">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    Sports Day
+                </div>
             </div>
-            <div class="gallery-item" style="background: linear-gradient(135deg, #0288d1, #03a9f4);">
-                <i class="fas fa-microscope"></i>
-                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            <div class="gallery-item" onclick="openLightbox('images/Science lab.png')">
+                <img src="images/Science lab.png" alt="Science Lab">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    Science Lab
+                </div>
             </div>
-            <div class="gallery-item" style="background: linear-gradient(135deg, #455a64, #607d8b);">
-                <i class="fas fa-chalkboard-teacher"></i>
-                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            <div class="gallery-item" onclick="openLightbox('images/art teacher.jpg')">
+                <img src="images/art teacher.jpg" alt="Classroom Learning">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    Classroom Learning
+                </div>
             </div>
         </div>
     </section>
@@ -1790,27 +2429,35 @@
         </div>
         <div class="events-container">
             <div class="event-card">
-                <div class="event-date">
-                    <div class="day">15</div>
-                    <div class="month">Dec 2024</div>
+                <div class="event-image">
+                    <!-- CHANGE: event-founders-day.jpg → apni image -->
+                    <img src="images/Award.png" alt="Founder's Day">
+                    <div class="event-date">
+                        <div class="day">05</div>
+                        <div class="month">Sep</div>
+                    </div>
                 </div>
                 <div class="event-content">
-                    <h3>Annual Day Celebration</h3>
-                    <p>Grand celebration with cultural programs, awards, and performances by students.</p>
+                    <h3>Founder's Day & Teacher's Day</h3>
+                    <p>Grand celebration marking our founding anniversary with cultural programs, awards, and honoring our dedicated teachers.</p>
                     <div class="event-meta">
-                        <span><i class="fas fa-clock"></i> 4:00 PM</span>
+                        <span><i class="fas fa-clock"></i> 10:00 AM</span>
                         <span><i class="fas fa-map-marker-alt"></i> School Auditorium</span>
                     </div>
                 </div>
             </div>
             <div class="event-card">
-                <div class="event-date">
-                    <div class="day">20</div>
-                    <div class="month">Dec 2024</div>
+                <div class="event-image">
+                    <!-- CHANGE: event-science.jpg → apni image -->
+                    <img src="images/Globe girl.png" alt="Science Exhibition">
+                    <div class="event-date">
+                        <div class="day">20</div>
+                        <div class="month">Dec</div>
+                    </div>
                 </div>
                 <div class="event-content">
                     <h3>Science Exhibition</h3>
-                    <p>Showcase of innovative science projects and experiments by our young scientists.</p>
+                    <p>Showcase of innovative science projects and experiments by our young scientists using modern facilities.</p>
                     <div class="event-meta">
                         <span><i class="fas fa-clock"></i> 10:00 AM</span>
                         <span><i class="fas fa-map-marker-alt"></i> Science Block</span>
@@ -1818,15 +2465,19 @@
                 </div>
             </div>
             <div class="event-card">
-                <div class="event-date">
-                    <div class="day">25</div>
-                    <div class="month">Dec 2024</div>
+                <div class="event-image">
+                    <!-- CHANGE: event-annual-day.jpg → apni image -->
+                    <img src="images/meet up.png" alt="Annual Day">
+                    <div class="event-date">
+                        <div class="day">15</div>
+                        <div class="month">Jan</div>
+                    </div>
                 </div>
                 <div class="event-content">
-                    <h3>Christmas Celebration</h3>
-                    <p>Festive celebration with carol singing, games, and distribution of gifts.</p>
+                    <h3>Annual Day Celebration</h3>
+                    <p>Grand annual celebration with cultural performances, prize distribution, and showcasing student talents.</p>
                     <div class="event-meta">
-                        <span><i class="fas fa-clock"></i> 11:00 AM</span>
+                        <span><i class="fas fa-clock"></i> 4:00 PM</span>
                         <span><i class="fas fa-map-marker-alt"></i> School Ground</span>
                     </div>
                 </div>
@@ -1843,9 +2494,10 @@
         <div class="testimonials-container">
             <div class="testimonial-card active">
                 <div class="testimonial-avatar">
-                    <i class="fas fa-user"></i>
+                    <!-- CHANGE: parent-1.jpg → apni image ya default rakhein -->
+                    <img src="images/parent-1.jpg" alt="Mr. Rajesh Kumar">
                 </div>
-                <p class="testimonial-quote">Dr. Radha Krishnan Vidya Mandir Inter College has provided an excellent learning environment for my child. The teachers are dedicated and the facilities are top-notch. I highly recommend this institution to all parents.</p>
+                <p class="testimonial-quote">Dr. Radha Krishnan Vidya Mandir Inter College has provided an excellent learning environment for my child. The vision of Dr. Manju Jain is reflected in every aspect of the school — from modern facilities to value-based education.</p>
                 <div class="testimonial-author">
                     <h4>Mr. Rajesh Kumar</h4>
                     <p>Parent of Class VIII Student</p>
@@ -1853,9 +2505,10 @@
             </div>
             <div class="testimonial-card">
                 <div class="testimonial-avatar">
-                    <i class="fas fa-user"></i>
+                    <!-- CHANGE: parent-2.jpg → apni image -->
+                    <img src="images/parent-2.jpg" alt="Mrs. Priya Sharma">
                 </div>
-                <p class="testimonial-quote">The holistic approach to education here is remarkable. My daughter has not only excelled academically but also developed great confidence and communication skills.</p>
+                <p class="testimonial-quote">The holistic development approach here is remarkable. My daughter has not only excelled academically but also developed great confidence through the smart learning environment and extracurricular activities.</p>
                 <div class="testimonial-author">
                     <h4>Mrs. Priya Sharma</h4>
                     <p>Parent of Class V Student</p>
@@ -1863,9 +2516,10 @@
             </div>
             <div class="testimonial-card">
                 <div class="testimonial-avatar">
-                    <i class="fas fa-user"></i>
+                    <!-- CHANGE: parent-3.jpg → apni image -->
+                    <img src="images/parent-3.jpg" alt="Mr. Ahmed Khan">
                 </div>
-                <p class="testimonial-quote">The school's focus on both academics and extracurricular activities has helped my son become a well-rounded individual. The faculty is extremely supportive and caring.</p>
+                <p class="testimonial-quote">The school's mission of "Learning for a Better Tomorrow" truly comes alive here. The faculty inspires freedom, kindness, respect, and responsibility in every student. Highly recommended!</p>
                 <div class="testimonial-author">
                     <h4>Mr. Ahmed Khan</h4>
                     <p>Parent of Class X Student</p>
@@ -1892,21 +2546,21 @@
                     <i class="fas fa-map-marker-alt"></i>
                     <div>
                         <h4>Address</h4>
-                        <p>Dr. Radha Krishnan Vidya Mandir Inter College, Aligarh, UP - 202001</p>
+                        <p>Dr. Radha Krishnan Vidya Mandir Inter College, Civil Lines, Unnao, Uttar Pradesh</p>
                     </div>
                 </div>
                 <div class="contact-item">
                     <i class="fas fa-phone-alt"></i>
                     <div>
                         <h4>Phone</h4>
-                        <p>+91 987-654-3210 / +91 123-456-7890</p>
+                        <p>+91 88087 55444<br>+91 96488 52205</p>
                     </div>
                 </div>
                 <div class="contact-item">
                     <i class="fas fa-envelope"></i>
                     <div>
                         <h4>Email</h4>
-                        <p>info@drrkvidyamandir.com</p>
+                        <p>rkvm1098@gmail.com</p>
                     </div>
                 </div>
                 <div class="contact-item">
@@ -1954,19 +2608,25 @@
     </section>
 
     <!-- Map Section -->
-    <div class="map">
-        <div class="map-placeholder">
-            <i class="fas fa-map-marked-alt"></i>
-            <p>Dr. Radha Krishnan Vidya Mandir Inter College, Aligarh, UP</p>
-        </div>
+    <div class="map-section">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3565.123456789!2d80.486!3d26.548!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sCivil%20Lines%2C%20Unnao!5e0!3m2!1sen!2sin!4v1234567890"
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
     </div>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-about">
-                <h3><i class="fas fa-graduation-cap"></i> Dr. Radha Krishnan Vidya Mandir Inter College</h3>
-                <p>Dr. Radha Krishnan Vidya Mandir Inter College is committed to providing quality education that nurtures young minds and prepares students for the challenges of tomorrow. Our holistic approach ensures overall development of every child.</p>
+                <div class="footer-logo">
+                    <!-- CHANGE: logo.png → apna logo file -->
+                    <img src="images/logo.png" alt="RKVM Logo">
+                    <h3>Dr. Radha Krishnan Vidya Mandir Inter College</h3>
+                </div>
+                <p>Founded in 1989 by Dr. Manju Jain, our institution is committed to "Learning for a Better Tomorrow" — empowering students through value-based education. Located in Civil Lines, Unnao, we have been nurturing future leaders for over 35 years.</p>
                 <div class="footer-social">
                     <a href="#"><i class="fab fa-facebook-f"></i></a>
                     <a href="#"><i class="fab fa-twitter"></i></a>
@@ -1996,21 +2656,26 @@
                 </ul>
             </div>
             <div class="footer-links">
-                <h4>Important Links</h4>
+                <h4>Contact Info</h4>
                 <ul>
-                    <li><a href="#"><i class="fas fa-chevron-right"></i> Admissions</a></li>
-                    <li><a href="#"><i class="fas fa-chevron-right"></i> Fee Structure</a></li>
-                    <li><a href="#"><i class="fas fa-chevron-right"></i> Calendar</a></li>
-                    <li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
-                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    <li><a href="tel:+918808755444"><i class="fas fa-phone"></i> +91 88087 55444</a></li>
+                    <li><a href="tel:+919648852205"><i class="fas fa-phone"></i> +91 96488 52205</a></li>
+                    <li><a href="mailto:rkvm1098@gmail.com"><i class="fas fa-envelope"></i> rkvm1098@gmail.com</a></li>
+                    <li><a href="#"><i class="fas fa-map-marker-alt"></i> Civil Lines, Unnao</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Form</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 Dr. Radha Krishnan Vidya Mandir Inter College. All Rights Reserved.</p>
-            <p>Designed with <i class="fas fa-heart" style="color: #e53935;"></i> for Excellence in Education</p>
+            <p>&copy; 2025 Dr. Radha Krishnan Vidya Mandir Inter College, Unnao. All Rights Reserved.</p>
+            <p>Founded by Dr. Manju Jain | Designed with <i class="fas fa-heart" style="color: #e53935;"></i> for Excellence in Education</p>
         </div>
     </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/918808755444" target="_blank" class="whatsapp-btn" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
 
     <!-- Scroll to Top Button -->
     <button class="scroll-top" id="scrollTop">
@@ -2021,9 +2686,13 @@
     <div class="modal" id="admissionModal">
         <span class="modal-close" onclick="closeModal()">&times;</span>
         <div class="modal-content">
-            <h2><i class="fas fa-graduation-cap"></i> Admission 2024-25</h2>
-            <p>Admissions are now open for the academic year 2024-25. Join our family of learners at Dr. Radha Krishnan Vidya Mandir Inter College!</p>
-            <form>
+            <div class="modal-logo">
+                <!-- CHANGE: logo.png → apna logo file -->
+                <img src="images/logo.png" alt="RKVM Logo">
+            </div>
+            <h2>Admission 2025-26</h2>
+            <p>Admissions are now open for the academic year 2025-26. Join our family of learners at Dr. Radha Krishnan Vidya Mandir Inter College, Civil Lines, Unnao!</p>
+            <form id="admissionForm">
                 <div class="form-group">
                     <input type="text" placeholder="Student's Name" required>
                 </div>
@@ -2045,7 +2714,9 @@
                         <option value="11-12">Class XI - XII</option>
                     </select>
                 </div>
-                <button type="submit" class="submit-btn">Submit Inquiry</button>
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Submit Inquiry
+                </button>
             </form>
         </div>
     </div>
@@ -2077,7 +2748,6 @@
         mobileNavClose.addEventListener('click', closeMobileMenu);
         mobileOverlay.addEventListener('click', closeMobileMenu);
 
-        // Close mobile menu on link click
         document.querySelectorAll('.mobile-nav-links a').forEach(link => {
             link.addEventListener('click', closeMobileMenu);
         });
@@ -2156,7 +2826,6 @@
             }, 16);
         }
 
-        // Intersection Observer for animations
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -2238,22 +2907,44 @@
             document.getElementById('admissionModal').classList.remove('active');
         }
 
-        // Close modal on outside click
         document.getElementById('admissionModal').addEventListener('click', function(e) {
             if (e.target === this) {
                 closeModal();
             }
         });
 
-        // Form Submission
+        // Lightbox Functions
+        function openLightbox(src) {
+            document.getElementById('lightboxImg').src = src;
+            document.getElementById('lightbox').classList.add('active');
+        }
+
+        document.getElementById('lightboxClose').addEventListener('click', function() {
+            document.getElementById('lightbox').classList.remove('active');
+        });
+
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                this.classList.remove('active');
+            }
+        });
+
+        // Form Submissions
         document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            alert('Thank you for your message! We will get back to you soon.');
+            alert('Thank you for your message! We will get back to you soon.\n\nYou can also reach us at:\n📞 +91 88087 55444\n📞 +91 96488 52205\n📧 rkvm1098@gmail.com');
             this.reset();
         });
 
+        document.getElementById('admissionForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your admission inquiry! Our team will contact you shortly.\n\n📞 +91 88087 55444\n📧 rkvm1098@gmail.com');
+            this.reset();
+            closeModal();
+        });
+
         // Add animation on scroll
-        const animateElements = document.querySelectorAll('.stat-card, .program-card, .facility-card, .event-card, .about-feature');
+        const animateElements = document.querySelectorAll('.stat-card, .program-card, .facility-card, .event-card, .about-feature, .highlight-card, .vma-card, .contact-item');
         
         const fadeObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -2269,6 +2960,14 @@
             el.style.transform = 'translateY(30px)';
             el.style.transition = `all 0.5s ${index * 0.1}s`;
             fadeObserver.observe(el);
+        });
+
+        // Keyboard ESC to close modal/lightbox
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+                document.getElementById('lightbox').classList.remove('active');
+            }
         });
     </script>
 </body>
